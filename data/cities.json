@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "seoul",
+    "name": "Seoul",
+    "nameKo": "서울",
+    "gradient": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+    "scores": {
+      "overall": 8.4,
+      "internet": 9.5,
+      "costOfLiving": 6.2,
+      "safety": 9.0,
+      "englishFriendly": 7.5,
+      "coworking": 8.8,
+      "social": 8.0
+    },
+    "costDetails": {
+      "rent1br": 1200,
+      "meal": 8,
+      "coffee": 4,
+      "coworkingDay": 15
+    },
+    "pros": [
+      "Ultra-fast internet (avg 600Mbps)",
+      "World-class public transit",
+      "Vibrant coworking scene",
+      "24/7 convenience stores everywhere"
+    ],
+    "cons": [
+      "High rent in central areas",
+      "Language barrier outside tourist zones",
+      "Air quality can be poor in spring"
+    ],
+    "summary": "South Korea's hyperconnected capital blends cutting-edge tech with rich culture. Ideal for nomads who want big-city energy with Asia's best internet speeds."
+  },
+  {
+    "slug": "busan",
+    "name": "Busan",
+    "nameKo": "부산",
+    "gradient": "linear-gradient(135deg, #0093E9 0%, #80D0C7 100%)",
+    "scores": {
+      "overall": 7.8,
+      "internet": 9.0,
+      "costOfLiving": 7.5,
+      "safety": 9.2,
+      "englishFriendly": 6.5,
+      "coworking": 7.0,
+      "social": 7.5
+    },
+    "costDetails": {
+      "rent1br": 900,
+      "meal": 7,
+      "coffee": 3.5,
+      "coworkingDay": 12
+    },
+    "pros": [
+      "Beautiful beaches and mountains",
+      "20% cheaper than Seoul",
+      "Fresh seafood at every corner",
+      "Great balance of city and nature"
+    ],
+    "cons": [
+      "Fewer coworking spaces than Seoul",
+      "Limited English in local neighborhoods",
+      "Hilly terrain (not bike-friendly)"
+    ],
+    "summary": "Korea's second-largest city offers beach vibes, mountains, and an authentic local feel at lower costs than Seoul. Perfect for nomads who want a relaxed lifestyle."
+  },
+  {
+    "slug": "jeju",
+    "name": "Jeju",
+    "nameKo": "제주",
+    "gradient": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+    "scores": {
+      "overall": 7.2,
+      "internet": 8.5,
+      "costOfLiving": 7.8,
+      "safety": 9.5,
+      "englishFriendly": 5.5,
+      "coworking": 6.0,
+      "social": 6.0
+    },
+    "costDetails": {
+      "rent1br": 800,
+      "meal": 10,
+      "coffee": 5,
+      "coworkingDay": 10
+    },
+    "pros": [
+      "Stunning volcanic landscapes",
+      "Extremely safe and peaceful",
+      "Unique island experience",
+      "Growing digital nomad community"
+    ],
+    "cons": [
+      "Limited flights (domestic hub only)",
+      "Small English-speaking expat community",
+      "Restaurants can be pricier than mainland",
+      "Car often necessary"
+    ],
+    "summary": "Korea's tropical island paradise is a UNESCO World Heritage site offering volcanic landscapes, clean air, and a growing remote-work scene for nature-loving nomads."
+  },
+  {
+    "slug": "incheon",
+    "name": "Incheon",
+    "nameKo": "인천",
+    "gradient": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
+    "scores": {
+      "overall": 6.8,
+      "internet": 9.0,
+      "costOfLiving": 8.0,
+      "safety": 9.0,
+      "englishFriendly": 7.0,
+      "coworking": 6.5,
+      "social": 6.0
+    },
+    "costDetails": {
+      "rent1br": 850,
+      "meal": 7,
+      "coffee": 3.5,
+      "coworkingDay": 10
+    },
+    "pros": [
+      "Direct airport connection to the world",
+      "25% cheaper than central Seoul",
+      "Quick subway access to Seoul (40-70 min)",
+      "International atmosphere near airport"
+    ],
+    "cons": [
+      "Less vibrant cultural scene",
+      "Commute to Seoul takes time",
+      "Fewer nomad meetups and events",
+      "Limited nightlife options"
+    ],
+    "summary": "Home to Korea's international airport, Incheon is a practical base for nomads who travel frequently. Close enough to Seoul, with lower costs and solid infrastructure."
+  },
+  {
+    "slug": "daegu",
+    "name": "Daegu",
+    "nameKo": "대구",
+    "gradient": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
+    "scores": {
+      "overall": 6.5,
+      "internet": 8.8,
+      "costOfLiving": 8.5,
+      "safety": 9.0,
+      "englishFriendly": 5.0,
+      "coworking": 5.5,
+      "social": 5.5
+    },
+    "costDetails": {
+      "rent1br": 700,
+      "meal": 6,
+      "coffee": 3,
+      "coworkingDay": 8
+    },
+    "pros": [
+      "Most affordable major Korean city",
+      "Authentic local Korean experience",
+      "Fast internet for the price",
+      "Low crime, very safe"
+    ],
+    "cons": [
+      "Very few English speakers",
+      "Small expat/nomad community",
+      "Limited coworking options",
+      "Extreme summer heat"
+    ],
+    "summary": "Korea's fourth-largest city is an affordable and authentic alternative for nomads on a budget. Less international than Seoul, but welcoming to those who embrace local culture."
+  }
+]
